@@ -1,0 +1,23 @@
+{
+  "name": "visa-espagne-2025",
+  "version": "1.0.0",
+  "description": "Site web pour convertir les visiteurs TikTok en clients WhatsApp et acheteurs de PDF",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "visa",
+    "espagne",
+    "travail",
+    "emploi",
+    "guide"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
